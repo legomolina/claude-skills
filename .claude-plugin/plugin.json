@@ -1,0 +1,9 @@
+{
+  "name": "legomolina-skills",
+  "version": "0.1.0",
+  "description": "Skills personales reutilizables entre proyectos.",
+  "author": {
+    "name": "Cristian Molina"
+  },
+  "license": "MIT"
+}
