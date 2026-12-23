@@ -1,7 +1,7 @@
 {
   "name": "legomolina-skills",
-  "version": "0.1.0",
-  "description": "Skills personales reutilizables entre proyectos.",
+  "version": "0.1.1",
+  "description": "Personal skills reused across projects.",
   "author": {
     "name": "Cristian Molina"
   },

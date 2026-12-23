@@ -1,12 +1,12 @@
 {
   "name": "legomolina-skills",
   "owner": { "name": "Cristian Molina" },
-  "description": "Skills personales de Claude Code reutilizables entre proyectos.",
+  "description": "Personal Claude Code skills reused across projects.",
   "plugins": [
     {
       "name": "legomolina-skills",
       "source": "./",
-      "description": "Skills personales reutilizables entre proyectos (init-guardrails, ...)."
+      "description": "Personal skills reused across projects (init-guardrails, ...)."
     }
   ]
 }
